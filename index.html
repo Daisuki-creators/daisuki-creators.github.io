@@ -115,6 +115,8 @@ h2{margin:0 0 10px;font-family:"Playfair Display",Georgia,serif;font-size:clamp(
 @media (max-width:640px){.pl{grid-template-columns:1fr}}
 .pkg .hit{font-weight:700;color:var(--accent);font-size:14px}
 .note{margin:18px 0 0;background:var(--blush);color:var(--blush-ink);border-radius:16px;padding:16px 20px;font-size:15px}
+.dg{display:inline-block;margin-bottom:18px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--accent);color:var(--accent);font-size:14px;font-weight:600;text-decoration:none;letter-spacing:.02em}
+.dg:hover{background:var(--accent);color:var(--accent-ink)}
 footer{padding:0 0 40px;font-size:14px;color:var(--soft)}
 .tags{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .tags li{padding:6px 13px;border-radius:999px;background:var(--blush);color:var(--blush-ink);font-size:14px;font-weight:600}
@@ -154,6 +156,7 @@ ul.extras li b{white-space:nowrap;color:var(--ink)}
 <main id="top" class="wrap">
   <div class="hero">
     <div>
+      <a class="dg" href="https://daisuki.global/" target="_blank" rel="noopener">Daisuki Global-ийн хөгжүүлж буй creator</a>
       <h1>Mood <span>by Huslen</span></h1>
       <p>Улаанбаатарын кафе, хоол, хобби, шинэ газруудыг өөрийн mood-оор харуулдаг лайфстайл creator.</p>
       <div class="who">
@@ -205,9 +208,9 @@ ul.extras li b{white-space:nowrap;color:var(--ink)}
 <div class="wrap">
   <section id="content" aria-labelledby="content-h">
     <h2 id="content-h">Контент</h2>
-    <p class="lead">Reel дээр дарж Instagram дээр шууд үзнэ үү.</p>
+    <p class="lead">Хамгийн их үзэлттэй 10 reel, ангилал бүрээс 2 жишээ. Reel дээр дарж Instagram дээр шууд үзнэ үү.</p>
     <div class="filters" role="group" aria-label="Контентын төрөл">
-      <button class="chip" data-cat="all" aria-pressed="true">Бүгд</button>
+      <button class="chip" data-cat="all" aria-pressed="true">Шилдэг 10</button>
       <button class="chip" data-cat="food" aria-pressed="false">Today’s Spot</button>
       <button class="chip" data-cat="fun" aria-pressed="false">Entertainment ба date</button>
       <button class="chip" data-cat="art" aria-pressed="false">Урлаг ба аялал</button>
@@ -262,7 +265,7 @@ ul.extras li b{white-space:nowrap;color:var(--ink)}
     <h3 class="sub">Нэмэлт үйлчилгээ</h3>
     <ul class="extras">
       <li><span>Partnership ads эрх, 30 хоног</span><b>Хүсэлтээр</b></li>
-      <li><span>Контентыг брэндийн хаягт ашиглах эрх</span><b>Багцад багтсан</b></li>
+      <li><span>Контентыг брэндийн хаягт ашиглах эрх, 6 сарын хугацаатай</span><b>Багцад багтсан</b></li>
       <li><span>Giveaway зохион байгуулах (оролцох нөхцөлд @moodby_huslen-ийг дагах багтана)</span><b>Хүсэлтээр</b></li>
     </ul>
   </section>
@@ -288,7 +291,7 @@ ul.extras li b{white-space:nowrap;color:var(--ink)}
       <a href="https://www.instagram.com/daisuki.global/" target="_blank" rel="noopener"><span style="opacity:.75">Instagram:</span> @daisuki.global</a>
     </div>
   </div>
-  <footer>© 2026 Mood by Huslen</footer>
+  <footer>© 2026 Daisuki Global</footer>
 </div>
 
 <script>
@@ -450,7 +453,7 @@ const TILES = [
  }
 ];
 const NOTES = {
-  all: "Хамгийн их үзэлттэй нь эхэндээ.",
+  all: "Сүүлийн үеийн хамгийн их үзэлттэй 10 reel.",
   food: "Кафе, хоолны газар, улирлын цэсийг богино, амттай reel-ээр.",
   fun: "Board game, тоглоомын газар, болзооны spot-ууд.",
   art: "Үзэсгэлэн, нууц урлагийн орон зай, хотын ойролцоох аялал.",
@@ -464,7 +467,7 @@ const note = document.getElementById("catnote");
 const eye = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
 function render(cat){
   grid.textContent = "";
-  TILES.filter(t => cat === "all" || t.cat === cat).forEach(t => {
+  (cat === "all" ? TILES.slice(0, 10) : TILES.filter(t => t.cat === cat).slice(0, 2)).forEach(t => {
     const a = document.createElement("a");
     a.className = "reel"; a.href = t.url; a.target = "_blank"; a.rel = "noopener";
     a.setAttribute("aria-label", t.title + ", " + t.views + " үзэлт, Instagram-д нээх");
