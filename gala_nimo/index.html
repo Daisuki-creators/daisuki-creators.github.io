@@ -480,14 +480,14 @@ footer a{color:var(--soft)}
   }
   wire("[data-k]","k",showA); wire("[data-p]","p",showP);
   showA("country"); showP("top");
-  const C={gr:"Get ready with me",mu:"Make up",wb:"Wear the Brand",dl:"Day in my life",bt:"Behind the scenes",pe:"Хэвлэл, workshop"};
+  const C={gr:"Get ready with me",mu:"Make up",wb:"Wear the Brand",dl:"Day in my life",bt:"Behind the scenes",up:"Upcycling"};
   const I=[
     ["managing","dl","“How are you managing it all?”","89.2K"],["warehouse","dl","Ажлын өдрийн нэг хэсэг","82.5K"],["cocktail","dl","Cocktail time","28.6K"],
     ["purple","mu","Ягаан нүдний будалт","335K"],["nails","mu","Хумсны look","221K"],["witch","mu","Halloween costume: Witch","128K"],
     ["unitel","wb","Wear the Brand × Unitel: T-shirt",""],
     ["grwm","gr","Get ready with me","67.2K"],["getrea","gr","Get ready with me, хувцас сонголт","33.3K"],
     ["puppet","bt","“Хонин түүх”, аварга хүүхэлдэй бүтээсэн явц","1.2M"],["cast","bt","Киноны дүрүүдийн хувцас, зураг авалт","121K"],["onset","bt","On set: “Хонин түүх” Part 2","92.6K"],
-    ["why","pe","“Би яагаад энд байхаа больсон бэ?”","139K"],["performer","pe","“The Performer” сэтгүүлийн нүүр",""],["workshop","pe","Textile upcycling workshop",""]
+    ["wsvid","up","Workshop with Gala: хуучин хувцсаа шинэ бүтээл болгоё",""],["workshop","up","Textile upcycling workshop",""],["refashion","up","Refashion Mongolia 2026",""]
   ];
   const gal=document.getElementById("gal"),chips=document.getElementById("gChips");
   gal.innerHTML=I.map((x,i)=>'<button class="gt" data-c="'+x[1]+'" data-i="'+i+'" aria-label="'+x[2]+'"><img loading="lazy" src="img/c/'+x[0]+'.jpg" alt="'+x[2]+'">'+(x[3]?'<span class="gv">'+x[3]+'</span>':'')+'<span class="gc">'+x[2]+'</span></button>').join("");
