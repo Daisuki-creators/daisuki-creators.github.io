@@ -179,20 +179,6 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
     </div>
   </section>
 
-<style>
-.grow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:end;height:180px;margin-top:28px;border-bottom:1px solid var(--line)}
-.grow div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
-.grow i{display:block;width:100%;max-width:56px;background:var(--line);border-radius:4px 4px 0 0}
-.grow div:last-child i{background:var(--red)}
-.grow b{font-size:14px}
-.gl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:8px;font-size:13px;color:var(--soft);text-align:center}
-</style>
-  <section id="growth" aria-labelledby="gr-h">
-    <h2 id="gr-h">Тогтвортой өсөлт</h2>
-    <p class="lead">Сүүлийн 6 сард 6,400 гаруй шинэ дагагч нэмэгдсэн. Дагагчийн сарын тоо:</p>
-    <div class="grow" id="grow"></div>
-    <div class="gl" id="growL"></div>
-  </section>
 
 
 <style>
@@ -458,10 +444,6 @@ footer a{color:var(--soft)}
   document.getElementById("lbN").addEventListener("click",()=>step(1));
   lb.addEventListener("click",e=>{if(e.target===lb)close();});
   document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1);});
-  const G=[["6-р сар",76.4],["7-р сар",78.9],["8-р сар",79.7],["9-р сар",80.1],["10-р сар",80.5],["11-р сар",81.2],["12-р сар",82.8]];
-  const lo=74,hi=Math.max(...G.map(g=>g[1]));
-  document.getElementById("grow").innerHTML=G.map(g=>'<div><b>'+g[1]+'K</b><i style="height:'+((g[1]-lo)/(hi-lo)*80+12)+'%"></i></div>').join("");
-  document.getElementById("growL").innerHTML=G.map(g=>'<span>'+g[0]+'</span>').join("");
 }
 </script>
 </body>
