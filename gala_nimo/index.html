@@ -240,7 +240,7 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
   </section>
 
 <style>
-.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px;align-items:start}
 @media (max-width:1000px){.pk{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.pk{grid-template-columns:1fr}}
 .pkg{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
@@ -250,6 +250,8 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
 .pkg h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.1}
 .pkg p{margin:0;color:var(--soft);font-size:15px}
 .pkg .fit{font-size:14px}.pkg .fit b{color:var(--ink)}
+.pex video{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:#000;display:block}
+.pex .ex{margin:8px 0 0;color:var(--red2);font-weight:600;font-size:14px}
 .pkg a{margin-top:auto;padding-top:6px;color:var(--red2);font-weight:700;text-underline-offset:3px}
 .rules{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
 .rules li{font-size:15px;color:var(--soft);padding-left:18px;position:relative}
@@ -263,7 +265,7 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
     <div class="pk">
       <div class="pkg"><h3>Нэг reel, бүтэн түүх</h3><p>Таны брэндийг өөрийн бүтээлч хэлээр хүргэнэ. Зар сурталчилгаа биш, storytelling. Нүүр будалт уу, гар урлал уу, challenge уу, богино түүх үү: брэндэд тань яг тохирох хэлбэрийг би олно.</p><p class="fit"><b>Тохиромжтой:</b> дагагчдын 76%-ийг эзлэх 18–34 насныхны сонирхдог бүх төрлийн брэнд</p><a href="#contact">Үнийн санал авах</a></div>
       <div class="pkg f"><span class="off">3+ хамтралд 10% хөнгөлөлт</span><h3>Бүтээлийн цуврал</h3><p>“Даашинз урлах” маягийн 3–5 ангийн процесс цуврал. Таны брэнд миний бүтээлийн замыг эхнээс нь дуустал хамт туулна. 3 ба түүнээс дээш удаагийн хамтралд 10% хөнгөлөлт эдлэнэ.</p><p class="fit"><b>Тохиромжтой:</b> даавуу, оёдлын хэрэгсэл, технологи, апп</p><a href="#contact">Үнийн санал авах</a></div>
-      <div class="pkg"><h3>Wear the Brand</h3><p><b>Брэнд хувцас байсан бол?</b> Таны брэндийн өнгө, түүх, бүтээгдэхүүнээс санаа авч хувцас урлах эсвэл look бүрдүүлэх challenge. Эскизээс эцсийн өмсгөл хүртэл бүгдийг харуулна.</p><p class="fit"><b>Тохиромжтой:</b> бүтээгдэхүүний нээлт, event, кампанит ажил</p><a href="#contact">Үнийн санал авах</a></div>
+      <div class="pkg"><h3>Wear the Brand</h3><p><b>Брэнд хувцас байсан бол?</b> Таны брэндийн өнгө, түүх, бүтээгдэхүүнээс санаа авч хувцас урлах эсвэл look бүрдүүлэх challenge. Эскизээс эцсийн өмсгөл хүртэл бүгдийг харуулна.</p><p class="fit"><b>Тохиромжтой:</b> бүтээгдэхүүний нээлт, event, кампанит ажил</p><div class="pex"><video controls playsinline preload="none" poster="img/unitel.jpg" aria-label="Wear the Brand × Unitel reel"><source src="img/unitel.mp4" type="video/mp4"></video><p class="ex">Жишээ: Unitel-ээс санаа авсан T-shirt</p></div><a href="#contact">Үнийн санал авах</a></div>
     </div>
     <style>
     .wtb{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:center;margin-top:28px;padding:clamp(20px,3vw,32px);border-radius:14px;background:var(--panel);border:1px solid var(--line)}
@@ -275,20 +277,6 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
     .wtb ol li{margin:4px 0}
     @media (max-width:760px){.wtb{grid-template-columns:1fr}.wtb video{max-width:300px;margin:0 auto}}
     </style>
-    <div class="wtb">
-      <video controls playsinline preload="none" poster="img/unitel.jpg" aria-label="Wear the Brand × Unitel reel"><source src="img/unitel.mp4" type="video/mp4"></video>
-      <div>
-        <p class="k">Wear the Brand, жишээ</p>
-        <h3>Unitel-ээс санаа авсан T-shirt</h3>
-        <p>Gala @unitelofficial-ийн өнгө, мэдрэмжээс санаа авч өдөр тутам өмсөх T-shirt-ээ өөрийн гараар урласан. Брэнд нь бүтээлийн түүхийн нэг хэсэг болж, үзэгч эхнээс нь дуустал дагаж үздэг.</p>
-        <ol>
-          <li>Санаа ба эскиз</li>
-          <li>Даавууны дэлгүүрээс брэндийн өнгөний даавуу сонгох</li>
-          <li>Эсгүүр, оёдол</li>
-          <li>Эцсийн өмсгөл, look</li>
-        </ol>
-      </div>
-    </div>
     <ul class="rules">
       <li><span><b>Англи хэлээр контент.</b> Аль ч багцыг англи хэл дээр (яриа, caption) бүтээх боломжтой. Дагагчдын 43% нь англи хэлтэй тул олон улсын брэнд гадаад аудиторт шууд хүрнэ.</span></li>
       <li><span><b>Бүтээлч эрх чөлөө.</b> Санааг хамтдаа гаргаж, эцсийн хэлбэрийг Gala өөрийн хэв маягаар бүтээнэ.</span></li>
