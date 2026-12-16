@@ -421,11 +421,12 @@ footer a{color:var(--soft)}
   const EYE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>';
   gal.innerHTML=I.map((x,i)=>'<button class="gt" data-c="'+x[1]+'" data-i="'+i+'" aria-label="'+x[2]+'"><span class="gi"><img loading="lazy" src="img/c/'+x[0]+'.jpg" alt="'+x[2]+'">'+(x[3]?'<span class="gv">'+EYE+x[3]+'</span>':'')+'</span><span class="gc">'+x[2]+'</span></button>').join("");
   const cnt=k=>I.filter(x=>k==="all"||x[1]===k).length;
-  chips.innerHTML=[["all","Бүгд"],...Object.entries(C)].map((c,i)=>'<button class="tab" aria-pressed="'+(i?"false":"true")+'" data-g="'+c[0]+'">'+c[1]+'<span>'+cnt(c[0])+'</span></button>').join("");
+  chips.innerHTML=[...Object.entries(C),["all","Бүгд"]].map((c,i)=>'<button class="tab" aria-pressed="'+(i?"false":"true")+'" data-g="'+c[0]+'">'+c[1]+'<span>'+cnt(c[0])+'</span></button>').join("");
   chips.querySelectorAll(".tab").forEach(b=>{b.setAttribute("aria-selected",b.getAttribute("aria-pressed"));b.addEventListener("click",()=>{
     chips.querySelectorAll(".tab").forEach(o=>{const on=o===b;o.setAttribute("aria-pressed",on);o.setAttribute("aria-selected",on);});
     gal.querySelectorAll(".gt").forEach(t=>t.classList.toggle("hide",b.dataset.g!=="all"&&t.dataset.c!==b.dataset.g));
   });});
+  chips.querySelector(".tab").click();
   const lb=document.getElementById("lb"),lbI=document.getElementById("lbI"),lbC=document.getElementById("lbC");
   let cur=0,last=null;
   const vis=()=>[...gal.querySelectorAll(".gt:not(.hide)")].map(t=>+t.dataset.i);
