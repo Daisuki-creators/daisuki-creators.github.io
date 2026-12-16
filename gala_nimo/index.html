@@ -256,7 +256,7 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
 </style>
   <section id="style" aria-labelledby="sy-h">
     <h2 id="sy-h">Контентын хэв маяг</h2>
-    <p class="lead">Эскизээс эхлээд манекен, нүүр будалт, кино costume, гудамжны style хүртэл. Нэг creator, олон өнгө төрх. Зургууд Gala-гийн Instagram-аас, үзэлтийн тоо reel дээр харагдаж буйгаар.</p>
+    <p class="lead">Эскизээс эхлээд манекен, нүүр будалт, кино costume, гудамжны style хүртэл. Төрөл бүрээс хамгийн өндөр үзэлттэй 3 постыг сонгосон. Үзэлтийн тоо reel дээр харагдаж буйгаар.</p>
     <div class="chips" id="gChips" role="toolbar" aria-label="Ангиллаар шүүх"></div>
     <div class="gal" id="gal"></div>
   </section>
@@ -403,7 +403,12 @@ footer a{color:var(--soft)}
   showA("country"); showP("top");
   const C={sk:"Эскиз ба дизайн",pr:"Оёдлын процесс",mu:"Нүүр будалт ба дүр",co:"Costume ба кино",st:"Style ба OOTD",pe:"Хэвлэл, workshop"};
   const I=[
-    ["puppet","co","“Хонин түүх”, аварга хүүхэлдэй","1.2M"],["redsketch","sk","Улаан даашинзны эскиз","256K"],["greensketch","sk","Ногоон торгон даашинзны эскиз","244K"],["lacedress","pr","Нэхсэн даашинз манекен дээр","238K"],["nails","mu","Хумсны look","221K"],["designwm","pr","Design with me","163K"],["leopard","st","Арга хэмжээний look","162K"],["why","pe","“Би яагаад энд байхаа больсон бэ?”","139K"],["witch","mu","Halloween costume: Witch","128K"],["cast","co","Киноны дүрүүдийн хувцас","121K"],["tape","pr","Атлиер дахь өдөр","116K"],["redsatin","pr","Улаан торгон даашинз","115K"],["winter","st","Өвлийн OOTD, Улаанбаатар","99.3K"],["redroom","mu","Дүрийн нүүр будалт","96.7K"],["halloweenp1","pr","Halloween costumes, Part 1","93.2K"],["onset","co","On set: “Хонин түүх” Part 2","92.6K"],["horned","co","Эвэртэй хар дүр","91.2K"],["blacksketch","sk","Хар даашинзны эскиз","84.6K"],["editorial","st","Editorial зураг авалт","78K"],["grwm","st","Get ready with me","67.2K"],["purple","mu","Ягаан нүдний будалт",""],["oni","mu","Halloween: Oni mask",""],["whiteface","mu","Дүрийн нүүр будалт",""],["eyeart","mu","Art makeup",""],["bat","co","Сарьсан багваахайн далавч",""],["victorian","co","Викторийн үеийн costume",""],["lace","st","Нэхсэн даашинзтай хөрөг",""],["performer","pe","“The Performer” сэтгүүлийн нүүр",""],["refashion","pe","Refashion Mongolia 2026",""],["workshop","pe","Textile upcycling workshop",""]
+    ["puppet","co","“Хонин түүх”, аварга хүүхэлдэй","1.2M"],["cast","co","Киноны дүрүүдийн хувцас","121K"],["onset","co","On set: “Хонин түүх” Part 2","92.6K"],
+    ["purple","mu","Ягаан нүдний будалт","335K"],["nails","mu","Хумсны look","221K"],["witch","mu","Halloween costume: Witch","128K"],
+    ["redsketch","sk","Улаан даашинзны эскиз","256K"],["greensketch","sk","Ногоон торгон даашинзны эскиз","244K"],["blacksketch","sk","Хар даашинзны эскиз","84.6K"],
+    ["lacedress","pr","Нэхсэн даашинз манекен дээр","238K"],["designwm","pr","Design with me","163K"],["tape","pr","Атлиер дахь өдөр","116K"],
+    ["leopard","st","Арга хэмжээний look","162K"],["winter","st","Өвлийн OOTD, Улаанбаатар","99.3K"],["editorial","st","Editorial зураг авалт","78K"],
+    ["why","pe","“Би яагаад энд байхаа больсон бэ?”","139K"],["performer","pe","“The Performer” сэтгүүлийн нүүр",""],["workshop","pe","Textile upcycling workshop",""]
   ];
   const gal=document.getElementById("gal"),chips=document.getElementById("gChips");
   gal.innerHTML=I.map((x,i)=>'<button class="gt" data-c="'+x[1]+'" data-i="'+i+'" aria-label="'+x[2]+'"><img loading="lazy" src="img/c/'+x[0]+'.jpg" alt="'+x[2]+'">'+(x[3]?'<span class="gv">'+x[3]+'</span>':'')+'<span class="gc">'+x[2]+'</span></button>').join("");
