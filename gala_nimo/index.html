@@ -45,7 +45,6 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
     <a class="brand" href="#top">Gala</a>
     <nav aria-label="Үндсэн цэс">
       <a class="nl" href="#audience">Аудитор</a>
-      <a class="nl" href="#work">Контент</a>
       <a class="nl" href="#style">Хэв маяг</a>
       <a class="nl" href="#brands">Брэнд</a>
       <a class="nl" href="#collab">Боломжууд</a>
@@ -189,52 +188,6 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
     <div class="gl" id="growL"></div>
   </section>
 
-<style>
-.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:30px}
-@media (max-width:900px){.work{grid-template-columns:1fr}}
-.plist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.plist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.plist .pt{font-weight:600}
-.plist .pv{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;color:var(--red2);text-align:right;line-height:1}
-.plist .pm{grid-column:1/-1;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--soft)}
-.plist .pm s{flex:1;height:4px;background:var(--line);border-radius:2px;text-decoration:none;overflow:hidden}
-.plist .pm s u{display:block;height:100%;background:var(--red);text-decoration:none}
-.series{display:flex;flex-direction:column;gap:14px}
-.ser{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
-.ser h3{margin:0 0 6px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.1}
-.ser p{margin:0;color:var(--soft);font-size:15px}
-.ser .ex{margin-top:8px;color:var(--red2);font-weight:600;font-size:14px}
-.mix{display:flex;height:14px;border-radius:7px;overflow:hidden;margin-top:6px}
-.mix i{display:block}
-.mixl{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px;font-size:13px;color:var(--soft)}
-.mixl b{color:var(--ink)}
-</style>
-  <section id="work" aria-labelledby="wk-h">
-    <h2 id="wk-h">Бүтээх үйл явц бол контент</h2>
-    <p class="lead">Хувцас урлах явцаа цуврал болгон харуулдаг нь үзэгчдийг дараагийн ангийг хүлээлгэж, брэндийг олон дахин харагдуулдаг. Контентын 86% нь reel.</p>
-    <div class="work">
-      <div>
-        <div class="tabs" role="tablist" aria-label="Постын жагсаалт">
-          <button class="tab" role="tab" aria-selected="true" data-p="top">Шилдэг</button>
-          <button class="tab" role="tab" aria-selected="false" data-p="recent">Сүүлийн</button>
-        </div>
-        <ol class="plist" id="pList"></ol>
-      </div>
-      <div>
-        <div class="series">
-          <div class="ser"><h3>Даашинз урлах цуврал</h3><p>10 хоногийн challenge, Part 1, 2, 3… Загвар, эсгүүр, оёдлоос эцсийн өмсгөл хүртэл.</p><p class="ex">Part 1, 242.9K үзэлт · EP.01, 223.6K үзэлт</p></div>
-          <div class="ser"><h3>Costume ба том төслүүд</h3><p>Хуяг, хатны хувцас, аварга хүүхэлдэй. Тайз, кино, брэндийн тусгай бүтээл.</p><p class="ex">John Sheepskin-тэй хүүхэлдэй, 1.2M үзэлт</p></div>
-          <div class="ser"><h3>Нүүр будалт, Halloween</h3><p>Дүрийн нүүр будалт, Oni mask зэрэг бүтээлч look-ууд.</p><p class="ex">Halloween Oni Mask, 346.3K үзэлт</p></div>
-          <div class="ser"><h3>OOTD, GRWM, styling</h3><p>Өдөр тутмын хувцаслалт, брэндийн хувцсыг өөрийн хэв маягаар style хийх.</p><p class="ex">@gumuda.store “basic skirt”, 412.8K үзэлт</p></div>
-          <div class="ser"><h3>RE:BORN</h3><p>Хаядаг жижиг зүйлсээс шинэ бүтээл төрүүлэх upcycling цуврал.</p><p class="ex">Episode 1, 633.4K үзэлт</p></div>
-        </div>
-        <div style="margin-top:22px">
-          <div class="mix" aria-hidden="true"><i style="width:86%;background:var(--red)"></i><i style="width:12%;background:var(--soft)"></i><i style="width:2%;background:var(--ivory)"></i></div>
-          <div class="mixl"><span><b>86%</b> reel</span><span><b>12%</b> carousel</span><span><b>2%</b> зураг</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
 
 <style>
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 20px}
@@ -461,16 +414,6 @@ footer a{color:var(--soft)}
     note.textContent=d.note;
     requestAnimationFrame(()=>requestAnimationFrame(()=>bars.querySelectorAll("i").forEach(i=>i.style.width=i.dataset.w+"%")));
   }
-  const P={
-    top:[["“Хонин түүх”, John Sheepskin-тэй хүүхэлдэй",1200,"42.4K like"],["Himalaya шампунь, урамшуулал",681.7,"10.1K like"],["#bebot",643.4,"46.6K like"],["RE:BORN, Episode 1",633.4,"14.2K like"],["Playtime-д юу өмсөх вэ? Нүүр будалт",567.4,"19.3K like"],["@gumuda.store-ийн “basic skirt”",412.8,"19.9K like"],["Хумс, үсний look, nail artist Mir",402.4,"11.3K like"],["Номын баяр дээр ээжтэйгээ",374,"17.5K like"]],
-    recent:[["Даашинз цуврал, Part 1",242.9,"4.5K like"],["EP.01, 10 хоногийн даашинз challenge",223.6,"6.4K like"],["Даашинзны сонголт: алийг нь авах вэ?",161.3,"3.4K like"],["Dotor Khuree-тэй styling",120.6,"2.2K like"],["Даашинз цуврал, Part 3",114,"2.5K like"],["2 дахь даашинз бэлэн боллоо",106.4,"2.3K like"],["Улаанбаатарын OOTD, all black",94.5,"1.5K like"],["Даашинз цуврал, Part 4",81.5,"1.8K like"]]
-  };
-  const list=document.getElementById("pList");
-  function fmt(v){return v>=1000?(v/1000).toFixed(1).replace(/\.0$/,"")+"M":String(v).replace(/\.0$/,"")+"K";}
-  function showP(k){
-    const d=P[k],mx=Math.max(...d.map(r=>r[1]));
-    list.innerHTML=d.map(r=>'<li><span class="pt">'+r[0]+'</span><span class="pv">'+fmt(r[1])+'</span><span class="pm"><s><u style="width:'+(r[1]/mx*100)+'%"></u></s>'+r[2]+'</span></li>').join("");
-  }
   function wire(sel,attr,fn){
     const tabs=[...document.querySelectorAll(sel)];
     tabs.forEach(t=>{
@@ -478,8 +421,8 @@ footer a{color:var(--soft)}
       t.addEventListener("keydown",e=>{const i=tabs.indexOf(t);let n=null;if(e.key==="ArrowRight")n=tabs[(i+1)%tabs.length];if(e.key==="ArrowLeft")n=tabs[(i-1+tabs.length)%tabs.length];if(n){n.focus();n.click();e.preventDefault();}});
     });
   }
-  wire("[data-k]","k",showA); wire("[data-p]","p",showP);
-  showA("country"); showP("top");
+  wire("[data-k]","k",showA);
+  showA("country");
   const C={gr:"Get ready with me",mu:"Make up",wb:"Wear the Brand",dl:"Day in my life",bt:"Behind the scenes",up:"Upcycling"};
   const I=[
     ["managing","dl","“How are you managing it all?”","89.2K"],["warehouse","dl","Ажлын өдрийн нэг хэсэг","82.5K"],["cocktail","dl","Cocktail time","28.6K"],
